@@ -1,0 +1,13 @@
+# Java/VS Code Files to Ignore
+*.class
+*.jar
+*.war
+# Eclipse/VS Code metadata
+.project
+.classpath
+.settings/
+bin/
+# VS Code metadata
+.vscode/
+# Generated files
+/out/
